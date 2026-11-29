@@ -30,6 +30,7 @@ type = "google"
 enabled = false
 
 [lockscreen]
+allow_empty_password = true
 blurred_desktop = true
 transition = []
 transition_duration = 100
