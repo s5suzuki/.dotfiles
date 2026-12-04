@@ -66,6 +66,9 @@ type = "scripted"
 [widget.date]
 format = "{:%b}{:%d}日{:%a}曜日"
 
+[widget.clock]
+format = "{:%H:%M:%S}"
+
 [idle]
 behavior_order = ["lock", "screen-off", "lock-and-suspend"]
 
