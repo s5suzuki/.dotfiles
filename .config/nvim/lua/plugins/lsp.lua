@@ -78,6 +78,7 @@ return {
 			vim.lsp.enable("bashls")
 			vim.lsp.enable("clangd")
 			vim.lsp.enable("verible")
+			vim.lsp.enable("veryl_ls")
 
 			local signs = { Error = " ", Warn = " ", Hint = " ", Info = " " }
 			for type, icon in pairs(signs) do
