@@ -20,6 +20,12 @@
 [merge]
     conflictStyle = zdiff3
 
+# Generic helper (non-GitHub hosts). Must come before the per-URL sections so
+# their empty `helper =` resets it. libsecret on Linux; macOS falls back to the
+# system gitconfig's osxkeychain.
+[credential]
+	helper = "!f() { h=/usr/lib/git-core/git-credential-libsecret; [ -x \"$h\" ] && exec \"$h\" \"$@\"; exit 0; }; f"
+
 [credential "https://github.com"]
 	helper =
 	helper = !$HOME/.dotfiles/src/scripts/git-credential-gh-user
@@ -39,5 +45,3 @@
 
 [include]
 	path = ~/.gitconfig.local
-[credential]
-	helper = /usr/lib/git-core/git-credential-libsecret
